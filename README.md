@@ -1,5 +1,7 @@
 # LeetCode Problem Difficulty Prediction
 
+# Live Deployment Link: https://find-difficulty.streamlit.app/
+
 Predicts whether a LeetCode problem is Easy, Medium or Hard from its statistics, topics and description text. The notebook covers the full workflow from raw data to a tuned model, and a Streamlit app serves the trained model.
 
 ## Overview
